@@ -10,13 +10,13 @@ Integrantes: Pedro Henrique Franco Moreira Amaral, Artur Carlo Costa Padua, Enzo
 
 ## Andamento
 
-- [x] **Semana 1:** estrutura do repositório, ambiente, webcam, landmarks e YOLO funcionando, código de referência executado
-- [x] **Semana 2:** detector de olhos e sonolência (EAR, calibração, histerese, temporizador); detector de celular (limiar, filtros, região, persistência); testes isolados
-- [x] **Extensão:** fadiga (PERCLOS e bocejos), como aviso antecipado separado da sonolência
-- [x] **Semana 3 (sistema):** motor de decisão com eventos (início, fim, duração), interface, alerta sonoro, `events.csv`, notificação no Telegram (extensão)
-- [x] **Custo computacional:** de 61% para 4,7% de CPU no vídeo de teste (ver abaixo)
-- [ ] **Semana 3 (dados):** gravação e rotulagem dos vídeos de teste
-- [ ] **Semana 4:** experimentos, métricas, análise de erros, documentação e apresentação
+- [x] **Semana 1:** estrutura do repositório, ambiente, webcam, landmarks e YOLO funcionando, código de referência executado.
+- [x] **Semana 2:** detector de olhos e sonolência (EAR, calibração, histerese, temporizador); detector de celular (limiar, filtros, região, persistência); testes isolados.
+- [x] **Extensão:** fadiga (PERCLOS e bocejos), como aviso antecipado separado da sonolência.
+- [x] **Semana 3 (sistema):** motor de decisão com eventos (início, fim, duração), interface, alerta sonoro, `events.csv`, notificação no Telegram (extensão).
+- [x] **Custo computacional:** de 61% para 4,7% de CPU no vídeo de teste (ver abaixo).
+- [ ] **Semana 3 (dados):** gravação e rotulagem dos vídeos de teste.
+- [ ] **Semana 4:** experimentos, métricas, análise de erros, documentação e apresentação.
 
 ## Instalação
 
