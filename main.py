@@ -3,7 +3,7 @@
 Uso:
   python main.py                       # webcam do settings.yaml
   python main.py --source video.mp4    # arquivo de vídeo
-  python main.py --no-calibration      # usa o limiar fixo do EAR do settings.yaml
+  python main.py --no-calibration      # usa o limiar fixo do EAR do settings
   python main.py --no-alerts           # sem som e sem Telegram (útil nos vídeos de teste)
 
 Teclas: q ou ESC sai · c recalibra os olhos · m mostra/esconde a malha do rosto
