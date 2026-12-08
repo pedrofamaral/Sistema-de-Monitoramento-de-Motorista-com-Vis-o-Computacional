@@ -1,16 +1,5 @@
 # PERCLOS: uma medida psicofisiológica válida do estado de alerta, avaliada pela vigilância psicomotora
 
-🌐 [English](README.md) | **Português**
-
-> **Tech Brief** — Federal Highway Administration (FHWA), Office of Motor Carriers
-> Publicação nº **FHWA-MCRT-98-006** · Outubro de 1998
->
-> Contato FHWA: Ron Knipling, HCS-30, (202) 366-2981
-> Contato NHTSA: Paul Rau, NRD-13, (202) 366-0418
->
-> *Tradução não oficial do original em inglês.*
-
----
 
 ## Sumário
 
